@@ -1,2 +1,23 @@
-# klencod-kotlin-LeraHost-Android-Project
-Project created by KLENCOD IDE
+# LeraHost
+
+مشروع Android أولي لإدارة ملفات تعريف السيرفرات محلياً.
+
+## المتطلبات
+- Android Studio حديث أو IDE يدعم مشاريع Android Gradle.
+- JDK 17.
+- Android SDK 36.
+- Gradle 8.14 أو إصدار متوافق يديره IDE.
+
+## الاستيراد
+1. فك ضغط `LeraHost.zip`.
+2. من IDE اختر Import/Open Project.
+3. افتح المجلد الذي يحتوي `settings.gradle.kts`.
+4. انتظر Gradle Sync.
+
+## الحالة الحالية
+- شاشة موافقة توضح أن الجهاز نفسه هو المضيف.
+- إنشاء وحذف ملفات تعريف السيرفرات.
+- حفظ الملفات محلياً باستخدام SharedPreferences.
+- أنواع الملفات المتاحة: Minecraft Java وMinecraft Bedrock وNode.js.
+
+**تنبيه:** هذه النسخة لا تشغّل سيرفرات فعلية. ملفات السيرفرات الحالية مجرد ملفات تعريف محلية. لا توجد مكتبات Node.js الأصلية أو محرك استضافة مدمج في هذه النسخة.
